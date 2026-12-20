@@ -4,9 +4,10 @@ Lean production website for AccelPro Academy.
 
 ## Structure
 
-- `public/index.html` — the website (single page)
-- `public/styles.css`, `public/script.js` — styling, starfield, menu and enquiry-form logic
-- `public/assets/` — logo mark (`logo-mark.svg`) and hero photo
+- `public/index.html`, `public/privacy.html` — the website (revamp, Dec 2026)
+- `public/styles.css`, `public/script.js` — styling and behaviour (hero network, finder, tabs, enquiry form)
+- `public/img/`, `public/fonts/` — logo, founder photo and self-hosted fonts (no third-party requests)
+- Enquiry form: posts to Web3Forms. Replace `REPLACE_WITH_WEB3FORMS_ACCESS_KEY` in `public/index.html` with the site's key, or point `script.js` at `/api/enquiries`.
 - `api/enquiries.js` — Vercel enquiry-form endpoint using private Blob storage
 - `vercel.json` — security headers
 
