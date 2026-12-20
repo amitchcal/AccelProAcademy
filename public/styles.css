@@ -66,6 +66,8 @@ nav.main{display:flex;gap:30px;align-items:center}
 nav.main a{text-decoration:none;font-weight:500;font-size:.96rem;opacity:.82;position:relative;padding:6px 0}
 nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .25s}
 nav.main a:hover{opacity:1}nav.main a:hover::after{width:100%}
+nav.main a.btn{padding:12px 22px;opacity:1;font-size:.95rem;white-space:nowrap}
+nav.main a.btn::after{display:none}
 .burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:rgba(243,235,217,.06);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--cream);position:relative;transition:.25s}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0}
@@ -78,7 +80,7 @@ nav.main a:hover{opacity:1}nav.main a:hover::after{width:100%}
   nav.main{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);padding:10px 20px 28px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s;visibility:hidden}
   nav.main.open{transform:none;visibility:visible}
   nav.main a{padding:16px 0;font:700 1.5rem var(--head);border-bottom:1px solid var(--line)}
-  nav.main .btn{margin-top:18px;justify-content:center;border-bottom:2px solid var(--gold);font:700 1rem var(--body)}
+  nav.main a.btn{margin-top:18px;justify-content:center;padding:15px 26px;border:2px solid var(--gold);font:700 1rem var(--body)}
 }
 
 /* ---------- hero ---------- */
@@ -110,7 +112,7 @@ nav.main a:hover{opacity:1}nav.main a:hover::after{width:100%}
 @media(max-width:980px){.hero .grid{grid-template-columns:1fr}.radar{width:min(100%,420px)}.scrollcue{display:none}}
 
 /* ---------- marquee ---------- */
-.marq{background:var(--gold);color:var(--ink);overflow:hidden;border-block:2px solid var(--ink);transform:rotate(-1.2deg);margin:-14px -20px 0;position:relative;z-index:3}
+.marq{background:var(--gold);color:var(--ink);overflow:hidden;border-block:2px solid var(--ink);position:relative;z-index:3}
 .marq .track{display:flex;width:max-content;animation:scroll 40s linear infinite}
 .marq:hover .track{animation-play-state:paused}
 .marq span{font:800 clamp(1.4rem,3vw,2.2rem)/1 var(--head);letter-spacing:-.02em;padding:18px 28px;white-space:nowrap;display:flex;align-items:center;gap:56px;text-transform:uppercase}
@@ -312,7 +314,6 @@ footer.site .about{max-width:22em;opacity:.7;margin-top:16px;font-size:.96rem}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
   .rv{opacity:1;transform:none}
-  .marq{transform:none}
 }
 
 /* privacy page */
