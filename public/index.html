@@ -294,10 +294,7 @@
       </dl>
     </div>
     <form class="cf rv d1" id="cf" novalidate>
-      <input type="hidden" name="access_key" value="REPLACE_WITH_WEB3FORMS_ACCESS_KEY">
-      <input type="hidden" name="subject" value="New enquiry from accelpro.academy">
-      <input type="hidden" name="from_name" value="AccelPro Academy website">
-      <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
       <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
       <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
@@ -307,7 +304,7 @@
           <option>AI Academy</option><option>Leadership Academy</option><option>Tech Academy</option><option>Digital Marketing Academy</option><option>Finance Academy</option>
           <option>Talk first</option><option>Join a programme</option><option>Train your team</option>
         </select></div>
-      <div class="full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Your role, your goal, and anything we should know."></textarea></div>
+      <div class="full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Your role, your goal, and anything we should know (at least 15 characters)." required minlength="15"></textarea></div>
       <div class="full ck"><input id="f-ok" type="checkbox" name="consent" required><label for="f-ok">I agree to be contacted about my enquiry. Details are in the <a href="privacy.html">privacy notice</a>.</label></div>
       <div class="full"><button class="btn" type="submit">Send enquiry <span class="arr">→</span></button></div>
       <p class="full" id="cf-msg" role="status"></p>

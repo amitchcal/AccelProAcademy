@@ -205,17 +205,18 @@
   }
   bindProg();
 
-  /* ---- contact form (Web3Forms) ---- */
+  /* ---- contact form: posts to /api/enquiries (Vercel function, stores in Blob) ---- */
   var f = $('#cf'), msg = $('#cf-msg');
   f.addEventListener('submit', function (e) {
     e.preventDefault(); msg.className = ''; msg.textContent = '';
-    if (f.botcheck.value) return;
-    if (!f.name.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value) || !f.consent.checked) { msg.className = 'warn'; msg.textContent = 'Please add your name, a valid email and tick the consent box.'; return; }
-    if (f.access_key.value.indexOf('REPLACE_') === 0) { msg.className = 'warn'; msg.textContent = 'The form is not connected yet. Please email info@accelpro.academy.'; return; }
+    var d = {};
+    ['name', 'email', 'phone', 'programme', 'message', 'website'].forEach(function (k) { d[k] = f.elements[k] ? f.elements[k].value : ''; });
+    if (d.website) return;
+    if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || d.message.trim().length < 15 || !f.consent.checked) { msg.className = 'warn'; msg.textContent = 'Please add your name, a valid email, a message of at least 15 characters, and tick the consent box.'; return; }
     msg.textContent = 'Sending…';
-    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
-      .then(function (r) { return r.json(); })
-      .then(function (j) { if (j.success) { msg.className = 'ok'; msg.textContent = 'Thank you. We will reply soon.'; f.reset(); } else throw 0; })
-      .catch(function () { msg.className = 'warn'; msg.textContent = 'Could not send. Please email info@accelpro.academy.'; });
+    fetch('/api/enquiries', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'x'); return j; }); })
+      .then(function (j) { msg.className = 'ok'; msg.textContent = j.message || 'Thank you. We will reply soon.'; f.reset(); })
+      .catch(function (err) { msg.className = 'warn'; msg.textContent = err.message && err.message !== 'x' ? err.message : 'Could not send. Please email info@accelpro.academy.'; });
   });
 })();
