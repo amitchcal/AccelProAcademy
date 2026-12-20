@@ -1,289 +1,336 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="nojs">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AccelPro Academy | Professional Learning</title>
-  <meta name="description" content="Build practical skills in AI, technology, leadership, finance and digital growth—guided by experience and designed for work that matters.">
-  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AccelPro Academy | AI, technology and leadership training for professionals</title>
+<meta name="description" content="AccelPro Academy trains working professionals in AI, technology, leadership, digital marketing and finance. Five academies, built around your job.">
+<link rel="canonical" href="https://accelpro.academy/">
+<meta property="og:title" content="AccelPro Academy">
+<meta property="og:description" content="Training in AI, technology and leadership for working professionals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://accelpro.academy/">
+<meta property="og:image" content="https://accelpro.academy/img/accelpro-logo.png">
+<meta name="theme-color" content="#131315">
+<link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.remove('nojs')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"AccelPro Academy","url":"https://accelpro.academy/","email":"info@accelpro.academy","parentOrganization":{"@type":"Organization","name":"Vividha Enterprise","url":"https://vividhaenterprise.com/"},"sameAs":["https://www.linkedin.com/company/accelpro-academy","https://www.youtube.com/@edugemyt"]}</script>
 </head>
 <body>
-  <canvas class="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <div class="wrap nav-in">
-      <a class="brand" href="#top" aria-label="AccelPro Academy home">
-        <img src="assets/logo-mark.svg" alt="" width="34" height="30">
-        <span class="word"><span>Accel<b>Pro</b></span><small>Academy</small></span>
-      </a>
-      <nav class="links" id="links">
-        <a href="#features">Why AccelPro</a>
-        <a href="#services">Academies</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#pricing">Options</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="pill" href="#contact">Book a conversation <span aria-hidden="true">→</span></a>
-      <button class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
-    </div>
-  </header>
+<header class="top">
+  <div class="wrap in">
+    <a class="brand" href="#top" aria-label="AccelPro Academy home">
+      <img src="img/logo-mark.svg" width="40" height="36" alt="">
+      <span>Accel<b>Pro</b><small>Academy</small></span>
+    </a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#find">Find your fit</a>
+      <a href="#academies">Academies</a>
+      <a href="#method">How we teach</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#options">Options</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#contact">Talk to us <span class="arr">→</span></a>
+    </nav>
+  </div>
+</header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero wrap">
-      <p class="kicker">Professional learning · Across globe</p>
-      <h1>Modern capability.<br><span class="dim">Real momentum.</span></h1>
-      <p class="lead">Build practical skills in AI, technology, leadership, finance and digital growth—guided by experience and designed for work that matters.</p>
-      <div class="actions">
-        <a class="pill gold" href="#services">Explore academies</a>
-        <a class="textlink" href="#contact">Book a conversation <span aria-hidden="true">→</span></a>
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero dark grain" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap grid">
+    <div>
+      <p class="pill mono"><i></i> AI · Technology · Leadership</p>
+      <h1>Skills that <br>make you<span class="swap" id="swap" aria-live="off"><span>faster.</span></span></h1>
+      <p class="lead">AccelPro Academy trains working professionals and teams. Every programme starts from your job, not from a syllabus, and ends with work you can use the next morning.</p>
+      <div class="btns">
+        <a class="btn" href="#find">Find your academy <span class="arr">→</span></a>
+        <a class="btn ghost" href="#contact">Book a conversation</a>
       </div>
+      <div class="stats">
+        <div><b data-count="30" data-suffix="+">30+</b><span>Years of industry experience</span></div>
+        <div><b data-count="5">5</b><span>Academies</span></div>
+        <div><b>India · Global</b><span>Learners and teams</span></div>
+      </div>
+    </div>
+    <div class="radar" id="radar" aria-hidden="true">
+      <span class="tag mono">Capability map</span>
+      <svg viewBox="-200 -200 400 400" role="img" aria-label="Animated map of five academies">
+        <defs>
+          <radialGradient id="rg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e3b23c" stop-opacity=".45"/><stop offset="1" stop-color="#e3b23c" stop-opacity=".05"/></radialGradient>
+        </defs>
+        <g fill="none" stroke="rgba(243,235,217,.14)" id="rings"></g>
+        <g stroke="rgba(243,235,217,.14)" id="spokes"></g>
+        <polygon id="poly2" fill="rgba(255,122,69,.10)" stroke="#ff7a45" stroke-width="1.5" stroke-dasharray="4 6"/>
+        <polygon id="poly" fill="url(#rg)" stroke="#e3b23c" stroke-width="2.5" stroke-linejoin="round"/>
+        <g id="dots"></g>
+        <g id="labels" font-family="JetBrains Mono, monospace" font-size="13" fill="#f3ebd9" letter-spacing="1.5"></g>
+      </svg>
+      <div class="cap mono"><span>Today</span><b>→ Your goal</b></div>
+    </div>
+  </div>
+  <div class="scrollcue mono"><span>Scroll</span><i></i></div>
+</section>
 
-      <figure class="frame">
-        <img src="assets/classroom.webp" alt="Professionals learning together around a laptop" width="1672" height="941">
-      </figure>
-    </section>
+<div class="marq" aria-hidden="true"><div class="track">
+  <span>AI at work</span><span>Leadership</span><span>Data and analytics</span><span>Digital marketing</span><span>Fintech</span><span>Project management with AI</span><span>Microsoft 365 Copilot</span><span>Investment banking</span>
+  <span>AI at work</span><span>Leadership</span><span>Data and analytics</span><span>Digital marketing</span><span>Fintech</span><span>Project management with AI</span><span>Microsoft 365 Copilot</span><span>Investment banking</span>
+</div></div>
 
-    <!-- Spec strip -->
-    <section class="wrap">
-      <dl class="specs">
-        <div><dt>Experience</dt><dd>30+ years<br><span>Professional experience</span></dd></div>
-        <div><dt>Academies</dt><dd>5 academies<br><span>Focused learning paths</span></dd></div>
-        <div><dt>Approach</dt><dd>Practical first<br><span>Built for application</span></dd></div>
-      </dl>
-    </section>
+<!-- ============ FINDER ============ -->
+<section class="finder light" id="find">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="label">Start here</p>
+      <h2>Two questions. <mark>One clear</mark> place to begin.</h2>
+      <p>Tell us what you want to do and where you work. We point you to the academy that fits and the way to join.</p>
+    </div>
+    <div class="fbox rv d1">
+      <div class="fq">
+        <h3>Question 1</h3>
+        <p class="q">What do you want to get better at?</p>
+        <div class="opts" id="q1" role="group" aria-label="Goal">
+          <button class="opt" data-v="ai" aria-pressed="false">Use AI in my daily work</button>
+          <button class="opt" data-v="lead" aria-pressed="false">Lead people and projects</button>
+          <button class="opt" data-v="mkt" aria-pressed="false">Grow a business online</button>
+          <button class="opt" data-v="tech" aria-pressed="false">Build data and tech skills</button>
+          <button class="opt" data-v="fin" aria-pressed="false">Work in finance and fintech</button>
+        </div>
+      </div>
+      <div class="fq">
+        <h3>Question 2</h3>
+        <p class="q">Who is this for?</p>
+        <div class="opts" id="q2" role="group" aria-label="Audience">
+          <button class="opt" data-v="me" aria-pressed="false">Just me</button>
+          <button class="opt" data-v="biz" aria-pressed="false">My own business</button>
+          <button class="opt" data-v="team" aria-pressed="false">My team or company</button>
+        </div>
+      </div>
+      <div class="res" id="res" aria-live="polite">
+        <p class="empty">Choose one answer in each column and your match appears here.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Why -->
-    <section class="block wrap" id="features">
-      <p class="kicker">Why AccelPro</p>
-      <h2>Clarity before complexity.</h2>
-      <p class="sub">Learning should change what you can do—not just what you know. Every experience connects modern ideas to the decisions, systems and responsibilities already in front of you.</p>
+<!-- ============ ACADEMIES ============ -->
+<section class="acad dark grain" id="academies">
+  <div class="wrap">
+    <div class="top rv">
+      <div><p class="label">Five academies</p><h2>Pick a lane. <br><span class="gold">Go deep.</span></h2></div>
+      <p>Each academy is a set of programmes for one field. Choose one, or ask us to combine them for your team.</p>
+    </div>
+    <div class="explorer">
+      <div class="tabs" role="tablist" aria-label="Academies">
+        <button class="tab" role="tab" id="t-ai" aria-selected="true" aria-controls="p-ai"><span class="n">01</span><span class="t">AI</span><span class="a">→</span></button>
+        <button class="tab" role="tab" id="t-lead" aria-selected="false" aria-controls="p-lead" tabindex="-1"><span class="n">02</span><span class="t">Leadership</span><span class="a">→</span></button>
+        <button class="tab" role="tab" id="t-tech" aria-selected="false" aria-controls="p-tech" tabindex="-1"><span class="n">03</span><span class="t">Tech</span><span class="a">→</span></button>
+        <button class="tab" role="tab" id="t-mkt" aria-selected="false" aria-controls="p-mkt" tabindex="-1"><span class="n">04</span><span class="t">Digital Marketing</span><span class="a">→</span></button>
+        <button class="tab" role="tab" id="t-fin" aria-selected="false" aria-controls="p-fin" tabindex="-1"><span class="n">05</span><span class="t">Finance</span><span class="a">→</span></button>
+      </div>
+      <div class="panels">
+        <article class="panel" role="tabpanel" id="p-ai" aria-labelledby="t-ai">
+          <div class="art"><svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g stroke="#e3b23c" stroke-opacity=".5" fill="none" class="dash"><path d="M90 60 L240 125 L90 190 M240 125 L420 70 M240 125 L420 180 M420 70 L520 125 M420 180 L520 125"/></g>
+            <g fill="#e3b23c"><circle cx="90" cy="60" r="7"/><circle cx="90" cy="190" r="7"/><circle class="pulse" cx="240" cy="125" r="11"/><circle cx="420" cy="70" r="7"/><circle cx="420" cy="180" r="7"/><circle class="pulse" cx="520" cy="125" r="9" fill="#ff7a45"/></g>
+          </svg></div>
+          <div class="body"><p class="k mono">Academy 01</p><h3>AI Academy</h3>
+            <p>For professionals who are not engineers. Learn to use AI tools on the documents, decisions and projects you handle every week.</p>
+            <ul class="chips"><li>AI at work with Microsoft 365 Copilot</li><li>AI for executives and managers</li><li>Project management with AI</li></ul>
+            <a class="btn" href="#contact" data-prog="AI Academy">Ask about this academy <span class="arr">→</span></a></div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-lead" aria-labelledby="t-lead" hidden>
+          <div class="art"><svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#e3b23c" stroke-width="3" stroke-linecap="round"><path d="M80 200 L200 150 L300 170 L420 90 L520 50"/></g>
+            <g fill="#e3b23c" class="float"><path d="M520 50 l-26 4 l12 12 z"/></g>
+            <g fill="#f3ebd9" fill-opacity=".14"><rect x="80" y="205" width="440" height="3"/><circle cx="200" cy="150" r="6"/><circle cx="300" cy="170" r="6"/><circle cx="420" cy="90" r="6"/></g>
+          </svg></div>
+          <div class="body"><p class="k mono">Academy 02</p><h3>Leadership Academy</h3>
+            <p>For managers and senior professionals who want to lead teams, run decisions and carry people with them.</p>
+            <ul class="chips"><li>Leading teams</li><li>Decision making</li><li>Leading with AI</li></ul>
+            <a class="btn" href="#contact" data-prog="Leadership Academy">Ask about this academy <span class="arr">→</span></a></div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-tech" aria-labelledby="t-tech" hidden>
+          <div class="art"><svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="#e3b23c"><rect class="bar" x="120" y="110" width="44" height="100"/><rect class="bar" style="animation-delay:.4s" x="200" y="70" width="44" height="140"/><rect class="bar" style="animation-delay:.8s" x="280" y="130" width="44" height="80"/><rect class="bar" style="animation-delay:1.2s" x="360" y="50" width="44" height="160"/><rect class="bar" style="animation-delay:1.6s" x="440" y="90" width="44" height="120" fill="#ff7a45"/></g>
+            <rect x="100" y="212" width="400" height="3" fill="#f3ebd9" fill-opacity=".2"/>
+          </svg></div>
+          <div class="body"><p class="k mono">Academy 03</p><h3>Tech Academy</h3>
+            <p>For people who want to work with data and build with technology, from first analysis to production pipelines.</p>
+            <ul class="chips"><li>Data analytics</li><li>Data science, ML and AI</li><li>Data engineering</li></ul>
+            <a class="btn" href="#contact" data-prog="Tech Academy">Ask about this academy <span class="arr">→</span></a></div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt" hidden>
+          <div class="art"><svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#e3b23c" stroke-width="2.5"><path d="M70 60 H530 L400 125 V200 L300 170 V125 Z" stroke-opacity=".6"/></g>
+            <g fill="#e3b23c"><circle class="pulse" cx="150" cy="40" r="6"/><circle class="pulse" cx="250" cy="30" r="6" style="animation-delay:.5s"/><circle class="pulse" cx="350" cy="42" r="6" style="animation-delay:1s"/><circle class="pulse" cx="450" cy="32" r="6" style="animation-delay:1.5s"/><circle cx="350" cy="215" r="10" fill="#ff7a45"/></g>
+          </svg></div>
+          <div class="body"><p class="k mono">Academy 04</p><h3>Digital Marketing Academy</h3>
+            <p>For founders, marketers and anyone building income online. Learn how to attract, convert and keep customers with AI in the loop.</p>
+            <ul class="chips"><li>AI-enabled affiliate marketing</li><li>Growth foundations</li></ul>
+            <a class="btn" href="https://accelproaffiliate.netlify.app/" rel="noopener">Visit the academy site <span class="arr">→</span></a></div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-fin" aria-labelledby="t-fin" hidden>
+          <div class="art"><svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#e3b23c" stroke-width="3"><path class="dash" d="M60 190 C140 190 160 100 240 120 S360 200 420 110 S500 60 540 50"/></g>
+            <g fill="#e3b23c"><circle class="pulse" cx="540" cy="50" r="9"/></g>
+            <g fill="#f3ebd9" fill-opacity=".14"><rect x="60" y="210" width="480" height="3"/><rect x="60" y="30" width="3" height="183"/></g>
+          </svg></div>
+          <div class="body"><p class="k mono">Academy 05</p><h3>Finance Academy</h3>
+            <p>For people in or entering financial services. Understand how money, markets and financial technology work in practice.</p>
+            <ul class="chips"><li>Fintech</li><li>Investment banking</li></ul>
+            <a class="btn" href="#contact" data-prog="Finance Academy">Ask about this academy <span class="arr">→</span></a></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <ol class="cols four">
-        <li><span class="num">01</span><h3>Relevant</h3><p>Start with the professional situation you want to improve.</p></li>
-        <li><span class="num">02</span><h3>Structured</h3><p>Move from context to practice through a clear learning path.</p></li>
-        <li><span class="num">03</span><h3>Challenging</h3><p>Sharpen judgement through thoughtful questions and application.</p></li>
-        <li><span class="num">04</span><h3>Usable</h3><p>Leave with tools and decisions you can take back to work.</p></li>
-      </ol>
-    </section>
-
-    <!-- Academies -->
-    <section class="block wrap" id="services">
-      <p class="kicker">Five focused academies</p>
-      <h2>Choose the capability that moves you forward.</h2>
-      <p class="sub">One premium learning platform, five distinct routes—each built around a clear learner promise and practical outcomes.</p>
-
-      <ul class="rows">
-        <li>
-          <span class="tag">Growth</span>
-          <div class="row-main">
-            <h3>Digital Marketing Academy</h3>
-            <p>Build modern acquisition and monetisation systems.</p>
-          </div>
-          <ul class="tracks"><li>AI-enabled affiliate marketing</li><li>Growth foundations</li></ul>
-          <a class="textlink" href="https://affiqube.com/">Explore academy <span aria-hidden="true">→</span></a>
-        </li>
-        <li>
-          <span class="tag">Applied AI</span>
-          <div class="row-main">
-            <h3>AI Academy</h3>
-            <p>Use AI confidently in decisions, delivery and role-specific work.</p>
-          </div>
-          <ul class="tracks"><li>Non-tech executives</li><li>Project managers</li><li>Specialist roles</li></ul>
-          <a class="textlink" href="#contact">Discuss your fit <span aria-hidden="true">→</span></a>
-        </li>
-        <li>
-          <span class="tag">Leadership</span>
-          <div class="row-main">
-            <h3>Leadership Academy</h3>
-            <p>Strengthen judgement, ownership and manager-led capability.</p>
-          </div>
-          <ul class="tracks"><li>Leadership programmes</li><li>Manager and team capability</li></ul>
-          <a class="textlink" href="#contact">Discuss your fit <span aria-hidden="true">→</span></a>
-        </li>
-        <li>
-          <span class="tag">Technology</span>
-          <div class="row-main">
-            <h3>Tech Academy</h3>
-            <p>Turn data and emerging technology into job-relevant capability.</p>
-          </div>
-          <ul class="tracks"><li>Data analytics</li><li>Data science, ML and AI</li><li>Data engineering</li></ul>
-          <a class="textlink" href="#contact">Discuss your fit <span aria-hidden="true">→</span></a>
-        </li>
-        <li>
-          <span class="tag">Finance</span>
-          <div class="row-main">
-            <h3>Finance Academy</h3>
-            <p>Build modern financial and transaction capability.</p>
-          </div>
-          <ul class="tracks"><li>Fintech</li><li>Investment banking</li></ul>
-          <a class="textlink" href="#contact">Discuss your fit <span aria-hidden="true">→</span></a>
-        </li>
+<!-- ============ AI DEMO ============ -->
+<section class="demo light" id="demo">
+  <div class="wrap cols">
+    <div class="rv">
+      <p class="label">What a session feels like</p>
+      <h2>You work on <mark>your own files</mark>, from hour one.</h2>
+      <p class="big">We do not show slides about AI. You bring a report, a plan or a spreadsheet from your week. We turn it into a repeatable method you keep.</p>
+      <ul class="ticks">
+        <li>Live exercises on documents like the ones you handle</li>
+        <li>Prompts and templates you take away</li>
+        <li>Clear rules on accuracy, privacy and when to double-check</li>
       </ul>
-    </section>
-
-    <!-- Portfolio -->
-    <section class="block wrap" id="portfolio">
-      <p class="kicker">Capability portfolio</p>
-      <h2>Learning designed around real work.</h2>
-      <p class="sub">Explore the kinds of systems, decisions and professional outcomes that shape each AccelPro learning experience.</p>
-
-      <div class="cols three panels">
-        <article>
-          <svg class="art" viewBox="0 0 240 120" aria-hidden="true">
-            <circle cx="40" cy="60" r="14"/><circle cx="40" cy="60" r="4" class="g"/>
-            <path d="M54 60 H96"/><rect x="96" y="44" width="40" height="32" rx="4"/>
-            <path d="M136 60 H170"/><path d="M170 36 v48 M170 36 h24 M170 84 h24"/>
-            <rect x="194" y="26" width="22" height="20" rx="3"/><rect x="194" y="74" width="22" height="20" rx="3" class="gs"/>
-          </svg>
-          <p class="tag">Digital growth blueprint</p>
-          <h3>From audience insight to an AI-enabled affiliate engine.</h3>
-          <p>Connect positioning, content, conversion and measurement in one practical operating system.</p>
-        </article>
-        <article>
-          <svg class="art" viewBox="0 0 240 120" aria-hidden="true">
-            <path d="M30 60 L80 60"/><path d="M80 60 L130 30 M80 60 L130 60 M80 60 L130 90"/>
-            <circle cx="80" cy="60" r="5" class="g"/>
-            <rect x="130" y="20" width="50" height="20" rx="10"/><rect x="130" y="50" width="50" height="20" rx="10" class="gs"/><rect x="130" y="80" width="50" height="20" rx="10"/>
-            <path d="M180 60 H214" class="gs"/><circle cx="214" cy="60" r="4" class="g"/>
-          </svg>
-          <p class="tag">AI decision system</p>
-          <h3>Use AI with confidence—not hype.</h3>
-          <p>Translate emerging tools into better decisions, stronger delivery and role-specific workflows.</p>
-        </article>
-        <article>
-          <svg class="art" viewBox="0 0 240 120" aria-hidden="true">
-            <path d="M30 96 H210"/><path d="M30 96 V20"/>
-            <rect x="50" y="70" width="16" height="26"/><rect x="80" y="58" width="16" height="38"/><rect x="110" y="62" width="16" height="34"/><rect x="140" y="44" width="16" height="52"/>
-            <path d="M58 64 L88 50 L118 54 L148 36 L196 22" class="gs"/><circle cx="196" cy="22" r="4" class="g"/>
-          </svg>
-          <p class="tag">Data to action</p>
-          <h3>Make information useful.</h3>
-          <p>Build the analytical thinking and technical fluency needed to move from data to action.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Learner priorities -->
-    <section class="block wrap" id="priorities">
-      <p class="kicker">Learner priorities</p>
-      <h2>Built around what professionals value.</h2>
-      <p class="sub">These are the needs the academy is designed to serve—not attributed customer endorsements.</p>
-
-      <div class="cols three quotes">
-        <figure><blockquote>“Help me cut through the noise and identify what is actually useful.”</blockquote><figcaption><span>Common learner need</span>Clarity and relevance</figcaption></figure>
-        <figure><blockquote>“Show me how to apply this in the work I already do.”</blockquote><figcaption><span>Common learner need</span>Practical implementation</figcaption></figure>
-        <figure><blockquote>“Give me a structured path without oversimplifying the challenge.”</blockquote><figcaption><span>Common learner need</span>Depth with direction</figcaption></figure>
-      </div>
-    </section>
-
-    <!-- Engagement options -->
-    <section class="block wrap" id="pricing">
-      <p class="kicker">Engagement options</p>
-      <h2>Start at the right level.</h2>
-      <p class="sub">Programme scope, delivery mode and investment vary. Begin with a complimentary conversation, then choose the format that fits your goal.</p>
-
-      <div class="cols three plans">
-        <div class="plan">
-          <p class="tag">Discover</p>
-          <h3>Fit conversation</h3>
-          <p class="price">Complimentary</p>
-          <p>Clarify your goal and identify the most relevant academy.</p>
-          <ul><li>Short context discussion</li><li>Learning-path recommendation</li><li>No obligation</li></ul>
-          <a class="pill gold" href="#contact">Book now</a>
-        </div>
-        <div class="plan">
-          <p class="tag">Focused</p>
-          <h3>Professional programme</h3>
-          <p class="price">Tailored quote</p>
-          <p>Build a defined capability through focused, practical learning.</p>
-          <ul><li>Role-relevant curriculum</li><li>Applied learning activities</li><li>Current schedule and format</li></ul>
-          <a class="pill" href="#contact">Request details</a>
-        </div>
-        <div class="plan">
-          <p class="tag">Scale</p>
-          <h3>Organisation cohort</h3>
-          <p class="price">Custom engagement</p>
-          <p>Strengthen shared capability across a team or leadership group.</p>
-          <ul><li>Context-led design</li><li>Cohort delivery</li><li>Organisation-specific focus</li></ul>
-          <a class="pill" href="#contact">Discuss a cohort</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="block wrap split" id="faq">
-      <div>
-        <p class="kicker">FAQ</p>
-        <h2>Useful answers before you enquire.</h2>
-      </div>
-      <div class="faq">
-        <details><summary>Who are the academies for?</summary><p>Working professionals, managers, founders, specialists and teams building practical capability for modern work.</p></details>
-        <details><summary>Are programmes online or in person?</summary><p>Delivery mode, location, duration and schedule vary by programme. Ask about the academy that interests you for current options.</p></details>
-        <details><summary>Can organisations arrange a cohort?</summary><p>Yes. Share your team, capability need and preferred timeline so the academy can discuss a suitable format.</p></details>
-        <details><summary>How do I choose the right academy?</summary><p>Start with the professional outcome you want. If more than one academy appears relevant, book a short fit conversation.</p></details>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="block wrap split contact" id="contact">
-      <div>
-        <p class="kicker">Start a conversation</p>
-        <h2>Bring the goal.<br><span class="dim">We’ll discuss the fit.</span></h2>
-        <p class="sub">Tell us where you want to go next. We’ll help identify the most useful learning path.</p>
-        <address>
-          <strong>Vividha Consultancy</strong>
-          <span>390 S N Roy Road, Kolkata 700038</span>
-          <span><a href="tel:+919731500452">9731500452</a> · <a href="tel:+919330352283">93303 52283</a> · <a href="tel:+919073947919">90739 47919</a></span>
-          <a href="mailto:info@accelpro.academy">info@accelpro.academy</a>
-          <a class="textlink" href="https://linkedin.com/amitchcal">LinkedIn <span aria-hidden="true">→</span></a>
-        </address>
-      </div>
-
-      <form id="contact-form" novalidate>
-        <div class="grid">
-          <label>Name<input name="name" required autocomplete="name"></label>
-          <label>Email ID<input name="email" type="email" required autocomplete="email"></label>
-          <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
-          <label>Programme of interest
-            <select name="programme">
-              <option>Not sure yet</option><option>Digital Marketing Academy</option><option>AI Academy</option><option>Leadership Academy</option><option>Tech Academy</option><option>Finance Academy</option><option>Organisation cohort</option>
-            </select>
-          </label>
-          <label class="full">What would you like help with?<textarea name="message" minlength="15" required rows="4"></textarea></label>
-          <label class="check full"><input name="whatsappOptIn" type="checkbox" value="yes"><span>Send me updates from AccelPro Digital Marketing Academy on WhatsApp. I can stop them any time.</span></label>
-        </div>
-        <button class="pill gold" type="submit">Send enquiry</button>
-        <p class="status" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap foot">
-      <div class="foot-brand">
-        <a class="brand big" href="#top" aria-label="AccelPro Academy home">
-          <img src="assets/logo-mark.svg" alt="" width="46" height="40">
-          <span class="word"><span>Accel<b>Pro</b></span><small>Academy</small></span>
-        </a>
-        <p>Practical learning in AI, technology, leadership, finance and digital marketing.</p>
-      </div>
-      <div>
-        <p class="tag">Explore</p>
-        <a href="#features">Why AccelPro</a><a href="#services">Academies</a><a href="#portfolio">Portfolio</a><a href="#pricing">Options</a><a href="#faq">FAQ</a>
-      </div>
-      <div>
-        <p class="tag">Contact</p>
-        <span>Vividha Consultancy</span><a href="mailto:info@accelpro.academy">info@accelpro.academy</a><a href="tel:+919731500452">9731500452</a><a href="https://linkedin.com/amitchcal">LinkedIn</a>
+      <a class="btn dk" href="#contact">Book a conversation <span class="arr">→</span></a>
+    </div>
+    <div class="rv d1">
+      <div class="term" aria-label="Example of an exercise from an AI session">
+        <div class="bar"><i></i><i></i><i></i><span>EXAMPLE EXERCISE · ILLUSTRATIVE</span></div>
+        <div class="scr" id="scr" aria-live="off"></div>
+        <button class="rep" id="rep" type="button">↻ Replay</button>
       </div>
     </div>
-    <div class="wrap legal"><span>© 2026 AccelPro Academy</span><span>A Vividha Consultancy initiative</span></div>
-  </footer>
+  </div>
+</section>
 
-  <script src="script.js?v=3"></script>
+<!-- ============ METHOD ============ -->
+<section class="method dark grain" id="method">
+  <div class="wrap">
+    <div class="head rv"><p class="label">How we teach</p><h2>Four rules we do not <span class="gold">break.</span></h2></div>
+    <div class="steps" id="steps">
+      <span class="prog" id="prog"></span>
+      <div class="step rv"><span class="num">01</span><h3>Relevant</h3><p>We start from your role and your problems. If a topic does not help your work, it is not in the room.</p></div>
+      <div class="step rv d1"><span class="num">02</span><h3>Structured</h3><p>One idea builds on the last. You always know where you are and what comes next.</p></div>
+      <div class="step rv d2"><span class="num">03</span><h3>Challenging</h3><p>You do the exercises yourself. Learning sticks when you struggle a little and get feedback.</p></div>
+      <div class="step rv d3"><span class="num">04</span><h3>Usable</h3><p>You leave with templates, checklists and a method you can run again without us.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACULTY ============ -->
+<section class="teach light" id="faculty">
+  <div class="wrap cols">
+    <div class="photo rv"><img src="img/amit.jpg" width="413" height="531" alt="Amit Chakraborty, founder of AccelPro Academy" loading="lazy"><span class="badge">FOUNDER</span></div>
+    <div class="rv d1">
+      <p class="label">Faculty</p>
+      <h2>Taught by someone who has run the projects.</h2>
+      <p class="role">Amit Chakraborty · Founder, AccelPro Academy</p>
+      <p>Amit has spent over three decades in industry across IT, financial services and engineering projects. Around fifteen of those years went into project and product management, including payments, fintech and investment banking work.</p>
+      <p>He teaches what he has had to do himself: plan a project, manage a client, and use new tools without breaking what already works.</p>
+      <ul class="tags"><li>Project management</li><li>Product management</li><li>Fintech and BFSI</li><li>AI and automation</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OPTIONS ============ -->
+<section class="opts-sec dark grain" id="options">
+  <div class="wrap">
+    <div class="head rv"><p class="label">Ways to work with us</p><h2>Start small. <span class="gold">Scale when it works.</span></h2></div>
+    <div class="tiers">
+      <div class="tier rv"><p class="k mono">Option 01</p><h3>Talk first</h3><p class="price">No cost</p><p>A short conversation about your goal, your level and what would help most.</p>
+        <ul><li>Fit check with the founder</li><li>Straight advice on the right level</li><li>A suggested starting point</li></ul>
+        <a class="btn ghost" href="#contact" data-prog="Talk first">Book a conversation</a></div>
+      <div class="tier hot rv d1"><span class="flag">Core offer</span><p class="k mono">Option 02</p><h3>Join a programme</h3><p class="price">Quote on request</p><p>A programme from one of the five academies, built for working professionals.</p>
+        <ul><li>Programme matched to your role</li><li>Exercises on your own work</li><li>Templates and materials to keep</li></ul>
+        <a class="btn" href="#contact" data-prog="Join a programme">Ask for a quote <span class="arr">→</span></a></div>
+      <div class="tier rv d2"><p class="k mono">Option 03</p><h3>Train your team</h3><p class="price">Custom engagement</p><p>A cohort for your organisation, shaped around your tools, your data rules and your goals.</p>
+        <ul><li>Needs review with your leads</li><li>Programme built for your team</li><li>Follow-up after the sessions</li></ul>
+        <a class="btn ghost" href="#contact" data-prog="Train your team">Plan a cohort</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq light" id="faq">
+  <div class="wrap cols">
+    <div class="rv"><p class="label">Questions</p><h2>Before you <mark>ask.</mark></h2></div>
+    <div class="rv d1">
+      <details><summary>Who are the programmes for?<i></i></summary><p>Working professionals, managers, founders and teams. Most learners are not engineers and do not need to be.</p></details>
+      <details><summary>Do I need a technical background?<i></i></summary><p>Not for the AI, Leadership, Digital Marketing and Finance academies. The Tech Academy has paths for beginners and for people who already code.</p></details>
+      <details><summary>Can you teach my team?<i></i></summary><p>Yes. We review your needs, tools and data rules first, then build the programme around them.</p></details>
+      <details><summary>What does it cost, and how long does it run?<i></i></summary><p>It depends on the programme and on whether it is for one person or a team. Tell us your goal and we will send a clear quote and schedule.</p></details>
+      <details><summary>Where are you based?<i></i></summary><p>We are in Kolkata and teach learners and teams across India and abroad.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact dark grain" id="contact">
+  <div class="wrap cols">
+    <div class="rv">
+      <p class="label">Contact</p>
+      <h2>Tell us what you want to <span class="gold">get better at.</span></h2>
+      <p class="big">A person reads every message. We usually reply the same working day.</p>
+      <dl class="det">
+        <dt>Email</dt><dd><a href="mailto:info@accelpro.academy">info@accelpro.academy</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+919330352283">+91 93303 52283</a><br><a href="tel:+919731500452">+91 97315 00452</a><br><a href="tel:+919073947919">+91 90739 47919</a></dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/919330352283?text=Hello%20AccelPro%20Academy">+91 93303 52283</a></dd>
+        <dt>Address</dt><dd>Vividha Enterprise Private Limited<br>390 S N Roy Road, Kolkata 700038</dd>
+        <dt>Follow</dt><dd><a href="https://www.linkedin.com/company/accelpro-academy" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@edugemyt" rel="noopener">YouTube</a> · <a href="https://vividha-command-centre.vercel.app/subscribe" rel="noopener">Newsletter</a></dd>
+      </dl>
+    </div>
+    <form class="cf rv d1" id="cf" novalidate>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+      <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="f-prog">Interested in</label>
+        <select id="f-prog" name="programme">
+          <option>Not sure yet</option>
+          <option>AI Academy</option><option>Leadership Academy</option><option>Tech Academy</option><option>Digital Marketing Academy</option><option>Finance Academy</option>
+          <option>Talk first</option><option>Join a programme</option><option>Train your team</option>
+        </select></div>
+      <div class="full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Your role, your goal, and anything we should know (at least 15 characters)." required minlength="15"></textarea></div>
+      <div class="full ck"><input id="f-ok" type="checkbox" name="consent" required><label for="f-ok">I agree to be contacted about my enquiry. Details are in the <a href="privacy.html">privacy notice</a>.</label></div>
+      <div class="full"><button class="btn" type="submit">Send enquiry <span class="arr">→</span></button></div>
+      <p class="full" id="cf-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="group dark">
+  <div class="wrap in">
+    <p>AccelPro Academy is part of Vividha Enterprise.</p>
+    <nav aria-label="Group sites"><a href="https://vividhaenterprise.com/">Vividha Enterprise</a><a href="https://accelsmith.com/">AccelSmith</a></nav>
+  </div>
+</div>
+
+<footer class="site dark">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="brand" href="#top"><img src="img/logo-mark.svg" width="40" height="36" alt=""><span>Accel<b>Pro</b><small>Academy</small></span></a><p class="about">Training in AI, technology and leadership for working professionals and teams.</p></div>
+      <div><h4>Academies</h4><ul><li><a href="#academies">AI</a></li><li><a href="#academies">Leadership</a></li><li><a href="#academies">Tech</a></li><li><a href="#academies">Digital Marketing</a></li><li><a href="#academies">Finance</a></li></ul></div>
+      <div><h4>Academy</h4><ul><li><a href="#method">How we teach</a></li><li><a href="#faculty">Faculty</a></li><li><a href="#options">Options</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="https://www.linkedin.com/company/accelpro-academy" rel="noopener">LinkedIn</a></li><li><a href="https://www.youtube.com/@edugemyt" rel="noopener">YouTube</a></li><li><a href="https://vividha-command-centre.vercel.app/subscribe" rel="noopener">Newsletter</a></li><li><a href="mailto:info@accelpro.academy">info@accelpro.academy</a></li></ul></div>
+    </div>
+    <div class="fine"><span>© 2026 AccelPro Academy · A Vividha Enterprise initiative</span><a href="privacy.html">Privacy</a></div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
 </body>
 </html>
