@@ -1,0 +1,13 @@
+# Tests the live site. Results show on the run page under Annotations. It never submits a form.
+name: Check the live site
+on:
+  push:
+    branches: [seo-steps-1-2, main]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/live_check.py
