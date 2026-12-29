@@ -1,0 +1,27 @@
+# Saves a copy of the public files of accelpro.academy on this branch. Read only: it changes nothing on the site.
+name: Save a copy of the live site
+on:
+  push:
+    branches: [live-backup-2026-12-29]
+    paths: [".github/workflows/snapshot.yml"]
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          B=https://accelpro.academy; mkdir -p live; cd live
+          curl -sS -A "Mozilla/5.0 (site backup)" -o index.html $B/
+          curl -sS -A "Mozilla/5.0 (site backup)" -o privacy.html $B/privacy.html
+          for i in 1 2 3; do
+            grep -hoE "(href|src|content)=\"[^\"#]+\.(css|js|png|jpg|jpeg|svg|webp|ico|html|pdf)[^\"]*\"|url\([^)]+\)" -r . --include=*.html --include=*.css | sed -E "s/^(href|src|content)=\"//; s/\"$//; s/^url\(['\"]?//; s/['\"]?\)$//; s/\?.*//; s#^https://accelpro.academy/##; s#^\./##; s#^/##" | grep -vE "^(https?:|data:|mailto:)" | sort -u | while read f; do
+              [ -f "$f" ] || { mkdir -p "$(dirname "$f")"; code=$(curl -sS -A "Mozilla/5.0 (site backup)" -o "$f" -w "%{http_code}" "$B/$f"); [ "$code" = 200 ] || { rm -f "$f"; echo "$code $f"; }; }
+            done
+          done
+          { for u in http://accelpro.academy/ https://www.accelpro.academy/ http://www.accelpro.academy/ $B/index.html $B/robots.txt $B/sitemap.xml $B/no-such-page $B/contact.php $B/.htaccess $B/; do echo "== $u"; curl -sS -A "Mozilla/5.0 (site backup)" -o /dev/null -D - "$u" | tr -d '\r' | grep -iE "^(HTTP|location|server|strict|x-|content-type|platform|panel|cache-control|last-modified)"; done; } > ../headers.txt
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A; git commit -m "Copy of the live site before the SEO work"; git push
