@@ -60,7 +60,10 @@ st, h, t = get(S + "/privacy.html"); p = Page(t); m = p.meta
 report(p.title == PT == m.get("og:title") and m.get("og:url") == S + "/privacy.html" == p.canon, "AP-11 privacy share title and address", m.get("og:title", "") + " " + m.get("og:url", ""))
 report(m.get("description", "").startswith("What AccelPro Academy collects") and m.get("og:description") == m.get("description"), "AP-09 privacy description", f"{len(m.get('description', ''))} characters")
 for z in ("accelpro-seo-update.zip", "2%20accelpro.academy-hostinger.zip"):
-    st = get(S + "/" + z)[0]; report(st == 404, "deleted zip " + z, str(st))
+    seen = {}
+    for i in range(30):  # repeated, because the CDN has several edge servers with their own copies
+        st, hd, _ = get(S + "/" + z); k = f"{st} from {hd.get('x-hcdn-request-id', '-')[-12:]}"; seen[k if st != 404 else 404] = seen.get(k if st != 404 else 404, 0) + 1
+    report(set(seen) == {404}, "deleted zip " + z + ", 30 requests", str(seen))
 st, h, _ = get(S + "/img/share.png"); report(st == 200, "share image", f"{st} {h.get('content-type')}")
 report(get(S + "/contact.php")[0] == 405, "form handler is running (no message sent)")
 report(all(get(S + "/" + f)[0] == 200 for f in ("styles.css?v=2", "script.js?v=3", "img/amit.jpg", "img/logo-mark.svg", "img/accelpro-logo.png")), "styles, script and images load")
