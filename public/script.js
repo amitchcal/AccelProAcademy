@@ -205,16 +205,16 @@
   }
   bindProg();
 
-  /* ---- contact form: posts to /api/enquiries (Vercel function, stores in Blob) ---- */
+  /* ---- contact form: posts to contact.php (PHP mail on Hostinger) ---- */
   var f = $('#cf'), msg = $('#cf-msg');
-  f.addEventListener('submit', function (e) {
+  if (f) f.addEventListener('submit', function (e) {
     e.preventDefault(); msg.className = ''; msg.textContent = '';
     var d = {};
     ['name', 'email', 'phone', 'programme', 'message', 'website'].forEach(function (k) { d[k] = f.elements[k] ? f.elements[k].value : ''; });
     if (d.website) return;
     if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || d.message.trim().length < 15 || !f.consent.checked) { msg.className = 'warn'; msg.textContent = 'Please add your name, a valid email, a message of at least 15 characters, and tick the consent box.'; return; }
     msg.textContent = 'Sending…';
-    fetch('/api/enquiries', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) })
+    fetch('contact.php', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'x'); return j; }); })
       .then(function (j) { msg.className = 'ok'; msg.textContent = j.message || 'Thank you. We will reply soon.'; f.reset(); })
       .catch(function (err) { msg.className = 'warn'; msg.textContent = err.message && err.message !== 'x' ? err.message : 'Could not send. Please email info@accelpro.academy.'; });
