@@ -1,0 +1,92 @@
+== http://accelpro.academy/
+HTTP/1.1 301 Moved Permanently
+Content-Type: text/html
+Location: https://accelpro.academy/
+platform: hostinger
+panel: hpanel
+Server: hcdn
+x-hcdn-request-id: 4a7082ef4cddc52cb0eb2761414bd71a-bos-edge8
+x-hcdn-cache-status: EXPIRED
+x-hcdn-upstream-rt: 0.001
+== https://www.accelpro.academy/
+HTTP/2 200 
+content-type: text/html
+last-modified: Tue, 22 Dec 2026 16:45:44 GMT
+platform: hostinger
+panel: hpanel
+x-content-type-options: nosniff
+server: hcdn
+x-hcdn-request-id: e0081f5f7be48455152b1c28aa7a6141-bos-edge13
+x-hcdn-cache-status: DYNAMIC
+x-hcdn-upstream-rt: 0.002
+== http://www.accelpro.academy/
+HTTP/1.1 301 Moved Permanently
+Content-Type: text/html
+Location: https://www.accelpro.academy/
+platform: hostinger
+panel: hpanel
+Server: hcdn
+x-hcdn-request-id: 4fb2ea582baecd381697daa1e90dad52-bos-edge14
+x-hcdn-cache-status: EXPIRED
+x-hcdn-upstream-rt: 0.001
+== https://accelpro.academy/index.html
+HTTP/2 200 
+content-type: text/html
+last-modified: Tue, 22 Dec 2026 16:45:44 GMT
+platform: hostinger
+panel: hpanel
+x-content-type-options: nosniff
+server: hcdn
+x-hcdn-request-id: 346d2c5f7ff2e64093bb96fe5ebddc83-bos-edge10
+x-hcdn-cache-status: DYNAMIC
+x-hcdn-upstream-rt: 0.002
+== https://accelpro.academy/robots.txt
+HTTP/2 404 
+content-type: text/html
+last-modified: Wed, 25 Nov 2026 12:26:14 GMT
+platform: hostinger
+panel: hpanel
+server: hcdn
+x-hcdn-request-id: 60c93a8cda3be66e93d7015b2ab2f56e-bos-edge14
+== https://accelpro.academy/sitemap.xml
+HTTP/2 404 
+content-type: text/html
+last-modified: Wed, 25 Nov 2026 12:26:14 GMT
+platform: hostinger
+panel: hpanel
+server: hcdn
+x-hcdn-request-id: 1032e9cf7cff986f0fbd4377c1e905c8-bos-edge10
+== https://accelpro.academy/no-such-page
+HTTP/2 404 
+content-type: text/html
+last-modified: Wed, 25 Nov 2026 12:26:14 GMT
+platform: hostinger
+panel: hpanel
+server: hcdn
+x-hcdn-request-id: f1dabd8744d3eb050c47fe41a4d0edf7-bos-edge12
+== https://accelpro.academy/contact.php
+HTTP/2 405 
+content-type: application/json; charset=utf-8
+x-powered-by: PHP/8.2.37
+platform: hostinger
+panel: hpanel
+x-content-type-options: nosniff
+server: hcdn
+x-hcdn-request-id: b076855f7ccb5af951c2eb0750113572-bos-edge9
+== https://accelpro.academy/.htaccess
+HTTP/2 403 
+content-type: text/html
+cache-control: private, no-cache, no-store, must-revalidate, max-age=0
+server: hcdn
+x-hcdn-request-id: f99d72c3f05d762b05e921c133838bde-bos-edge8
+== https://accelpro.academy/
+HTTP/2 200 
+content-type: text/html
+last-modified: Tue, 22 Dec 2026 16:45:44 GMT
+platform: hostinger
+panel: hpanel
+x-content-type-options: nosniff
+server: hcdn
+x-hcdn-request-id: 7873f1c571d36cb19df59883af55e805-bos-edge10
+x-hcdn-cache-status: DYNAMIC
+x-hcdn-upstream-rt: 0.003
