@@ -74,6 +74,7 @@ for n in ("", "privacy.html"):
     report(not wrong, "AP-P1 five security headers /" + n, str(wrong or "all five"))
     t = get(f"{S}/{n}")[2]; report("<h4" not in t and t.count('class="fh"') == 3, "AP-P2 footer labels are text /" + n)
 report("The cost and length of an AccelPro Academy programme depend on which programme you choose" in get(S + "/")[2], "AP-P3 cost answer")
+report("AI at work with Microsoft 365 Copilot" not in get(S + "/")[2] and get(S + "/")[2].count("<li>AI for executives and managers</li>") == 1, "course name corrected on the AI Academy card")
 out.append(f"INFO | ALL-08 GPTBot request | {get(S + '/', 'Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)')[0]}")
 print("\n".join(out))
 print("::notice title=Live check::" + f"{bad} failed%0A" + "%0A".join(x.replace("%", "%25") for x in out))
