@@ -50,6 +50,9 @@ PROPOSED = [  # id, before, after
 badge = lambda i: f'<b class="pv">{i}</b>' if PREVIEW else ""
 def home():
     t = common(old("index.html"), True)
+    # moving strip: four copies of the words instead of two, so wide screens never show a gap
+    a = t.index('<div class="track">\n') + 20; b = t.index("</div></div>", a)
+    t = t[:b] + t[a:b] + t[b:]
     for i, a, b in PROPOSED:
         if i in SKIP: continue
         if PREVIEW:   # mark the spot, in the review copy only
@@ -241,6 +244,14 @@ def page(f):
     return t[:a] + main + t[b:]
 
 CSS = '''
+
+/* ---------- moving strip, Jan 2027: slim, yellow text on the black background ---------- */
+.marq{background:var(--ink);color:var(--gold);border-block:1px solid var(--line)}
+.marq .track{padding:13px 0;animation-duration:130s}
+.marq span{font:500 .82rem/1.5 var(--mono);letter-spacing:.1em;padding:0 24px;gap:48px;color:var(--gold)}
+.marq::before,.marq::after{content:"";position:absolute;top:0;bottom:0;width:12%;z-index:1;pointer-events:none}
+.marq::before{left:0;background:linear-gradient(90deg,var(--ink),transparent)}
+.marq::after{right:0;background:linear-gradient(270deg,var(--ink),transparent)}
 
 /* ---------- added Jan 2027: links and notes on the home page, and the new pages ---------- */
 .more{margin:0 0 22px}
