@@ -1,0 +1,11 @@
+# AccelPro Academy
+
+> AccelPro Academy, based in Kolkata, India, trains working professionals and company teams in AI, leadership, technology, digital marketing and finance.
+
+## Main pages
+
+- [Home](https://accelpro.academy/): the five academies, how we teach, ways to join and common questions, including fees and refund terms
+- [AI courses for working professionals](https://accelpro.academy/ai-courses-working-professionals-kolkata.html): two live online courses, with fees, hours, schedule and certificate rules
+- [AI training for teams](https://accelpro.academy/ai-training-for-teams-kolkata.html): how a company programme works, data safety and questions to ask any provider
+- [About](https://accelpro.academy/about.html): the founder, the company and what each academy teaches
+- [Contact](https://accelpro.academy/contact.html): WhatsApp, email, address and enquiry form

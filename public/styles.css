@@ -323,3 +323,43 @@ footer.site .about{max-width:22em;opacity:.7;margin-top:16px;font-size:.96rem}
 .doc h2{font-size:1.5rem;margin:34px 0 8px;font-weight:700}
 .doc p{max-width:44em;opacity:.88}
 .doc a{color:var(--golddeep);font-weight:600}
+
+/* ---------- added Jan 2027: links and notes on the home page, and the new pages ---------- */
+.more{margin:0 0 22px}
+.teach .more{margin:24px 0 0}.contact .more{margin:28px 0 0}
+.more a{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px}
+.more a:hover{color:var(--gold2)}.light .more a:hover{color:var(--golddeep)}
+.nt{font-size:.92rem;opacity:.75}
+.faq details p a{font-weight:600}
+.pgtop{padding:150px 0 70px}
+.pgtop h1{font-size:clamp(2.3rem,5.6vw,4.4rem);font-weight:800;max-width:16em;margin-bottom:24px}
+.pgtop .lead{font-size:clamp(1.1rem,1.6vw,1.25rem);max-width:44em;color:rgba(243,235,217,.82)}
+.crumb{margin-bottom:26px;color:rgba(243,235,217,.65)}.crumb a{color:var(--gold2)}
+.pg{padding:96px 0}
+.pg h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08}
+.pg .head{max-width:800px;margin-bottom:44px}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.split>*{min-width:0}
+.txt>*+*{margin-top:20px}.txt h3{margin-top:36px;line-height:1.2}.txt>h3:first-child{margin-top:0}
+.txt p{max-width:42em;font-size:1.06rem}.txt .ticks{margin-bottom:0}
+.dark .ticks li::before{background-color:var(--ink3)}
+.pg p a,.teach p a{font-weight:600;text-decoration-color:var(--gold);text-underline-offset:3px}
+.ticks.no li::before{background:none;content:"–";font-weight:700;text-align:center;margin-top:0}
+.nb{white-space:nowrap}
+.dark+.end{border-top:1px solid var(--line)}
+.after{margin-top:34px;max-width:46em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px}
+.cards>div{border-radius:var(--r);border:1.5px solid var(--creamline);padding:26px;background:rgba(255,255,255,.35)}
+.dark .cards>div{border-color:var(--line);background:var(--ink2)}
+.cards h3{margin-bottom:10px;font-size:1.35rem}
+.tiers.two{grid-template-columns:repeat(2,1fr)}
+ol.steps{list-style:none;grid-template-columns:repeat(3,1fr);row-gap:54px}ol.steps::before{display:none}ol.steps .step{padding-top:96px}ol.steps h3{font-size:1.5rem}
+.tblw{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;min-width:440px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1.5px solid var(--creamline)}
+.tbl thead th{font:500 .78rem var(--mono);letter-spacing:.06em;text-transform:uppercase;border-bottom-color:var(--ink)}
+.tbl tbody th{font-weight:700;width:30%}
+.teach.dark .photo img{border-color:var(--ink3)}
+.end .big{font-size:1.15rem;opacity:.85;margin:18px 0 30px;max-width:36em}
+.contact.sub{padding-top:40px}.contact.sub h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+@media(max-width:900px){.pg{padding:70px 0}.split{grid-template-columns:1fr;gap:26px}.tiers.two{grid-template-columns:1fr}ol.steps{grid-template-columns:1fr 1fr}.pgtop{padding:120px 0 54px}}
+@media(max-width:540px){ol.steps{grid-template-columns:1fr}.tbl{min-width:0;font-size:.93rem}.tbl th,.tbl td{padding-right:10px}.tbl thead th{font-size:.68rem;letter-spacing:0}}
