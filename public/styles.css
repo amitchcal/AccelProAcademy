@@ -297,7 +297,7 @@ form.cf .ck a{color:var(--gold2)}
 .group a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--ink)}
 footer.site{padding:60px 0 32px;border-top:1px solid var(--line)}
 footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px}
-footer.site h4{font:500 .75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer.site .fh{font:500 .75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
 footer.site ul{list-style:none;display:grid;gap:10px}
 footer.site a{text-decoration:none;opacity:.8}footer.site a:hover{opacity:1;color:var(--gold2)}
 footer.site .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:24px;border-top:1px solid var(--line);font-size:.86rem;opacity:.6}

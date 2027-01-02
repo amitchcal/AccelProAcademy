@@ -2,7 +2,7 @@
 name: Check the live site
 on:
   push:
-    branches: [seo-steps-1-2, main]
+    branches: [audit-2027-01, main]
   workflow_dispatch:
 jobs:
   check:

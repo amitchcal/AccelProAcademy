@@ -67,7 +67,13 @@ for z in ("accelpro-seo-update.zip", "2%20accelpro.academy-hostinger.zip"):
 st, h, _ = get(S + "/img/share.png"); report(st == 200, "share image", f"{st} {h.get('content-type')}")
 report(get(S + "/contact.php")[0] == 405, "form handler is running (no message sent)")
 report(all(get(S + "/" + f)[0] == 200 for f in ("styles.css?v=2", "script.js?v=3", "img/amit.jpg", "img/logo-mark.svg", "img/accelpro-logo.png")), "styles, script and images load")
-h = get(S + "/")[1]; report(h.get("x-content-type-options") == "nosniff", "existing security headers kept")
+WANT = {"x-frame-options": "SAMEORIGIN", "strict-transport-security": "max-age=86400", "content-security-policy": "upgrade-insecure-requests; frame-ancestors 'self'",
+        "x-content-type-options": "nosniff", "referrer-policy": "strict-origin-when-cross-origin"}
+for n in ("", "privacy.html"):
+    h = get(f"{S}/{n}")[1]; wrong = {k: h.get(k) for k, v in WANT.items() if h.get(k) != v}
+    report(not wrong, "AP-P1 five security headers /" + n, str(wrong or "all five"))
+    t = get(f"{S}/{n}")[2]; report("<h4" not in t and t.count('class="fh"') == 3, "AP-P2 footer labels are text /" + n)
+report("The cost and length of an AccelPro Academy programme depend on which programme you choose" in get(S + "/")[2], "AP-P3 cost answer")
 out.append(f"INFO | ALL-08 GPTBot request | {get(S + '/', 'Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)')[0]}")
 print("\n".join(out))
 print("::notice title=Live check::" + f"{bad} failed%0A" + "%0A".join(x.replace("%", "%25") for x in out))
